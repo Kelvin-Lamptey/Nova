@@ -1,0 +1,244 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Features | Nova">
+  <Nav />
+  <main class="max-w-6xl mx-auto px-6">
+
+    <!-- Hero area -->
+    <div class="pt-32 pb-16" data-animate>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white leading-tight">
+        Every feature you need<br />
+        <span class="gradient-text">to ship with confidence.</span>
+      </h1>
+      <p class="text-slate-400 text-lg mt-4">Explore our platform capabilities in detail.</p>
+    </div>
+
+    <!-- Sticky sidebar navigation + content -->
+    <div class="flex pb-16">
+
+      <!-- Left sidebar -->
+      <aside class="hidden md:block w-56 shrink-0">
+        <nav class="sticky top-24 flex flex-col gap-0">
+          <a href="#deployment" data-sidebar-link="deployment" class="sidebar-link text-sm text-slate-500 hover:text-white py-2 pl-4 border-l-2 border-slate-800 hover:border-indigo-500 transition">Deployment</a>
+          <a href="#analytics" data-sidebar-link="analytics" class="sidebar-link text-sm text-slate-500 hover:text-white py-2 pl-4 border-l-2 border-slate-800 hover:border-indigo-500 transition">Analytics</a>
+          <a href="#collaboration" data-sidebar-link="collaboration" class="sidebar-link text-sm text-slate-500 hover:text-white py-2 pl-4 border-l-2 border-slate-800 hover:border-indigo-500 transition">Collaboration</a>
+          <a href="#security" data-sidebar-link="security" class="sidebar-link text-sm text-slate-500 hover:text-white py-2 pl-4 border-l-2 border-slate-800 hover:border-indigo-500 transition">Security</a>
+          <a href="#api" data-sidebar-link="api" class="sidebar-link text-sm text-slate-500 hover:text-white py-2 pl-4 border-l-2 border-slate-800 hover:border-indigo-500 transition">API</a>
+          <a href="#integrations" data-sidebar-link="integrations" class="sidebar-link text-sm text-slate-500 hover:text-white py-2 pl-4 border-l-2 border-slate-800 hover:border-indigo-500 transition">Integrations</a>
+        </nav>
+      </aside>
+
+      <!-- Right content area -->
+      <div class="flex-1 pl-0 md:pl-12">
+
+        <!-- Section 1: Deployment -->
+        <section id="deployment" class="py-16 border-b border-slate-800/30" data-animate>
+          <h2 class="text-2xl font-bold text-white">Lightning-fast global deployment</h2>
+          <p class="text-slate-400 mt-4 leading-relaxed">
+            Deploy your applications to the edge in seconds, not minutes. Nova distributes your builds across 12 global regions automatically, ensuring your users always connect to the nearest point of presence. Every deployment is atomic, versioned, and instantly reversible.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
+            <div class="glass-light rounded-xl p-4">
+              <div class="text-white font-semibold text-sm">Sub-3s deploys</div>
+              <p class="text-slate-400 text-sm mt-1">From git push to live in under three seconds with incremental builds and smart caching.</p>
+            </div>
+            <div class="glass-light rounded-xl p-4">
+              <div class="text-white font-semibold text-sm">12 global regions</div>
+              <p class="text-slate-400 text-sm mt-1">Automatic distribution across North America, Europe, Asia, and Oceania edge nodes.</p>
+            </div>
+            <div class="glass-light rounded-xl p-4">
+              <div class="text-white font-semibold text-sm">Zero-downtime</div>
+              <p class="text-slate-400 text-sm mt-1">Blue-green deployments ensure your users never experience interruptions during rollouts.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Analytics -->
+        <section id="analytics" class="py-16 border-b border-slate-800/30" data-animate>
+          <h2 class="text-2xl font-bold text-white">Real-time analytics dashboard</h2>
+          <p class="text-slate-400 mt-4 leading-relaxed">
+            Monitor every metric that matters. Track page views, API response times, error rates, and user conversions in real time. Our analytics pipeline processes millions of events per second so your dashboards are always up to date.
+          </p>
+          <div class="glass-light rounded-xl p-6 mt-8">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-sm font-semibold text-white">Traffic Overview</span>
+              <span class="text-xs text-slate-500">Last 7 days</span>
+            </div>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-sm mb-1">
+                  <span class="text-slate-400">Page Views</span>
+                  <span class="text-white font-mono">1.24M</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-800">
+                  <div class="h-2 rounded-full bg-gradient-to-r from-indigo-500 to-cyan-400" style="width: 87%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-1">
+                  <span class="text-slate-400">API Requests</span>
+                  <span class="text-white font-mono">842K</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-800">
+                  <div class="h-2 rounded-full bg-gradient-to-r from-purple-500 to-pink-400" style="width: 64%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-1">
+                  <span class="text-slate-400">Conversions</span>
+                  <span class="text-white font-mono">23.4K</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-800">
+                  <div class="h-2 rounded-full bg-gradient-to-r from-cyan-500 to-green-400" style="width: 38%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-1">
+                  <span class="text-slate-400">Error Rate</span>
+                  <span class="text-white font-mono">0.03%</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-800">
+                  <div class="h-2 rounded-full bg-gradient-to-r from-green-500 to-emerald-400" style="width: 3%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Collaboration -->
+        <section id="collaboration" class="py-16 border-b border-slate-800/30" data-animate>
+          <h2 class="text-2xl font-bold text-white">Built for teams</h2>
+          <p class="text-slate-400 mt-4 leading-relaxed">
+            Collaborate seamlessly with granular roles, permissions, and real-time presence. Whether your team is five people or five hundred, Nova keeps everyone in sync with shared environments, review workflows, and instant notifications.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
+            <div class="glass-light rounded-xl p-4">
+              <div class="text-white font-semibold text-sm">Role-based access</div>
+              <p class="text-slate-400 text-sm mt-1">Define custom roles with fine-grained permissions for every resource and environment.</p>
+            </div>
+            <div class="glass-light rounded-xl p-4">
+              <div class="text-white font-semibold text-sm">Comments & threads</div>
+              <p class="text-slate-400 text-sm mt-1">Leave feedback directly on deployments, preview URLs, and configuration changes.</p>
+            </div>
+            <div class="glass-light rounded-xl p-4">
+              <div class="text-white font-semibold text-sm">Live presence</div>
+              <p class="text-slate-400 text-sm mt-1">See who is online and what they are working on with real-time cursor and activity indicators.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 4: Security -->
+        <section id="security" class="py-16 border-b border-slate-800/30" data-animate>
+          <h2 class="text-2xl font-bold text-white">Enterprise-grade security</h2>
+          <p class="text-slate-400 mt-4 leading-relaxed">
+            Security is not an afterthought. Nova is built from the ground up with encryption at rest and in transit, automated vulnerability scanning, and compliance certifications that meet the strictest enterprise requirements.
+          </p>
+          <div class="flex flex-wrap gap-3 mt-8">
+            <span class="glass-light inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm text-white font-medium">
+              <span class="h-2 w-2 rounded-full bg-green-400"></span>
+              SOC2
+            </span>
+            <span class="glass-light inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm text-white font-medium">
+              <span class="h-2 w-2 rounded-full bg-green-400"></span>
+              HIPAA
+            </span>
+            <span class="glass-light inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm text-white font-medium">
+              <span class="h-2 w-2 rounded-full bg-green-400"></span>
+              GDPR
+            </span>
+          </div>
+        </section>
+
+        <!-- Section 5: API -->
+        <section id="api" class="py-16 border-b border-slate-800/30" data-animate>
+          <h2 class="text-2xl font-bold text-white">API-first architecture</h2>
+          <p class="text-slate-400 mt-4 leading-relaxed">
+            Everything you can do in the dashboard, you can do through our REST and GraphQL APIs. Automate deployments, manage teams, configure domains, and query analytics programmatically with comprehensive SDKs for every major language.
+          </p>
+          <div class="glass-light rounded-xl p-6 mt-8 overflow-x-auto">
+            <pre class="font-mono text-sm text-slate-300 leading-relaxed"><code set:html={`<span class="text-slate-500">// Deploy with a single API call</span>
+<span class="text-purple-400">const</span> response = <span class="text-purple-400">await</span> nova.deployments.<span class="text-cyan-400">create</span>(\{
+  <span class="text-indigo-400">project</span>: <span class="text-green-400">"my-app"</span>,
+  <span class="text-indigo-400">branch</span>: <span class="text-green-400">"main"</span>,
+  <span class="text-indigo-400">environment</span>: <span class="text-green-400">"production"</span>
+\});`} /></pre>
+          </div>
+        </section>
+
+        <!-- Section 6: Integrations -->
+        <section id="integrations" class="py-16" data-animate>
+          <h2 class="text-2xl font-bold text-white">Connects to your stack</h2>
+          <p class="text-slate-400 mt-4 leading-relaxed">
+            Nova plugs into the tools you already use. Connect your repositories, notification channels, cloud providers, and container registries in just a few clicks. Our integration library is always growing.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-8">
+            <div class="glass-light rounded-xl p-4 flex items-center gap-3">
+              <span class="h-3 w-3 rounded-full bg-white"></span>
+              <span class="text-white text-sm font-medium">GitHub</span>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-center gap-3">
+              <span class="h-3 w-3 rounded-full bg-orange-400"></span>
+              <span class="text-white text-sm font-medium">GitLab</span>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-center gap-3">
+              <span class="h-3 w-3 rounded-full bg-purple-400"></span>
+              <span class="text-white text-sm font-medium">Slack</span>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-center gap-3">
+              <span class="h-3 w-3 rounded-full bg-cyan-400"></span>
+              <span class="text-white text-sm font-medium">Vercel</span>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-center gap-3">
+              <span class="h-3 w-3 rounded-full bg-yellow-400"></span>
+              <span class="text-white text-sm font-medium">AWS</span>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-center gap-3">
+              <span class="h-3 w-3 rounded-full bg-blue-400"></span>
+              <span class="text-white text-sm font-medium">Docker</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+  <Footer />
+
+  <!-- Sidebar scroll spy -->
+  <script>
+    const sections = document.querySelectorAll('section[id]');
+    const sidebarLinks = document.querySelectorAll('.sidebar-link');
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            sidebarLinks.forEach((link) => {
+              const linkTarget = link.getAttribute('data-sidebar-link');
+              if (linkTarget === id) {
+                link.classList.add('text-white', 'border-indigo-500');
+                link.classList.remove('text-slate-500', 'border-slate-800');
+              } else {
+                link.classList.remove('text-white', 'border-indigo-500');
+                link.classList.add('text-slate-500', 'border-slate-800');
+              }
+            });
+          }
+        });
+      },
+      {
+        threshold: 0.2,
+        rootMargin: '0px 0px -60% 0px'
+      }
+    );
+
+    sections.forEach((section) => {
+      observer.observe(section);
+    });
+  </script>
+</Layout>

@@ -1,0 +1,237 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Documentation | Nova">
+  <Nav />
+  <main>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-12 max-w-6xl mx-auto px-6" data-animate>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white">Documentation</h1>
+      <p class="text-lg text-slate-400 mt-4">Everything you need to get started with Nova.</p>
+      <div class="mt-8 relative max-w-xl">
+        <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+          <svg class="w-5 h-5 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+          </svg>
+        </div>
+        <input
+          type="text"
+          placeholder="Search docs..."
+          class="glass w-full rounded-xl pl-12 pr-4 py-3 text-sm text-slate-200 placeholder-slate-500 bg-transparent border-0 outline-none focus:ring-1 focus:ring-indigo-500/50"
+          disabled
+        />
+      </div>
+    </section>
+
+    <!-- Main Content: Sidebar + Content -->
+    <div class="flex max-w-6xl mx-auto px-6 pb-24">
+
+      <!-- Left Sidebar -->
+      <aside class="hidden md:block w-56 shrink-0">
+        <nav class="sticky top-24 flex flex-col gap-0">
+
+          <!-- Getting Started -->
+          <div class="mb-6">
+            <h4 class="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-2">Getting Started</h4>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-indigo-500 text-white transition-colors">Introduction</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Quick Start</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Installation</a>
+          </div>
+
+          <!-- Core Concepts -->
+          <div class="mb-6">
+            <h4 class="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-2">Core Concepts</h4>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Projects</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Deployments</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Environments</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Team Management</a>
+          </div>
+
+          <!-- API Reference -->
+          <div class="mb-6">
+            <h4 class="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-2">API Reference</h4>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Authentication</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Deployments API</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Projects API</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Webhooks</a>
+          </div>
+
+          <!-- Guides -->
+          <div class="mb-6">
+            <h4 class="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-2">Guides</h4>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">CI/CD Integration</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Custom Domains</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Environment Variables</a>
+            <a href="#" class="block text-sm py-1.5 pl-3 border-l-2 border-slate-800 text-slate-500 hover:text-white hover:border-indigo-500 transition-colors">Monitoring</a>
+          </div>
+
+        </nav>
+      </aside>
+
+      <!-- Right Content Area -->
+      <div class="flex-1 pl-0 md:pl-12">
+
+        <!-- Breadcrumb -->
+        <div class="text-sm text-slate-500" data-animate>
+          <span>Docs</span>
+          <span class="mx-2">/</span>
+          <span>Getting Started</span>
+          <span class="mx-2">/</span>
+          <span class="text-slate-300">Quick Start</span>
+        </div>
+
+        <!-- Title -->
+        <h2 class="text-3xl font-bold text-white mt-2" data-animate>Quick Start</h2>
+        <p class="text-slate-400 mt-4 leading-relaxed" data-animate>
+          Get up and running with Nova in under five minutes. This guide walks you through installing the CLI, authenticating your account, initializing a project, and deploying it to production.
+        </p>
+
+        <!-- Prerequisites -->
+        <div class="glass-light rounded-xl p-6 mt-8" data-animate>
+          <h3 class="text-sm font-semibold text-white uppercase tracking-wider">Prerequisites</h3>
+          <ul class="mt-4 space-y-2.5">
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <span class="h-1.5 w-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+              Node.js 18+
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <span class="h-1.5 w-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+              A GitHub account
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <span class="h-1.5 w-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+              An AWS/GCP/Azure account (optional)
+            </li>
+          </ul>
+        </div>
+
+        <!-- Step 1: Install the CLI -->
+        <section class="mt-12" data-animate>
+          <h3 class="text-xl font-semibold text-white">1. Install the CLI</h3>
+          <p class="text-slate-400 mt-3 leading-relaxed">
+            Install the Nova CLI globally using npm. This gives you access to the <code class="font-mono text-sm text-indigo-300">nova</code> command in your terminal.
+          </p>
+          <div class="relative mt-4">
+            <div class="bg-slate-900 rounded-xl p-5 font-mono text-sm text-slate-200 overflow-x-auto">
+              <span class="text-slate-500 select-none">$ </span>npm install -g @nova/cli
+            </div>
+            <button class="absolute top-3 right-3 glass text-xs text-slate-400 px-2.5 py-1 rounded-lg hover:text-white transition-colors">Copy</button>
+          </div>
+        </section>
+
+        <!-- Step 2: Authenticate -->
+        <section class="mt-12" data-animate>
+          <h3 class="text-xl font-semibold text-white">2. Authenticate</h3>
+          <p class="text-slate-400 mt-3 leading-relaxed">
+            Log in to your Nova account. This creates a secure session and stores your credentials locally.
+          </p>
+          <div class="relative mt-4">
+            <div class="bg-slate-900 rounded-xl p-5 font-mono text-sm text-slate-200 overflow-x-auto">
+              <span class="text-slate-500 select-none">$ </span>nova login
+            </div>
+            <button class="absolute top-3 right-3 glass text-xs text-slate-400 px-2.5 py-1 rounded-lg hover:text-white transition-colors">Copy</button>
+          </div>
+          <div class="glass-light rounded-lg p-4 mt-4 border-l-2 border-indigo-500">
+            <p class="text-sm text-slate-300">
+              This will open your browser for OAuth authentication. Your token is stored securely in <code class="font-mono text-indigo-300">~/.nova/credentials</code>
+            </p>
+          </div>
+        </section>
+
+        <!-- Step 3: Initialize Your Project -->
+        <section class="mt-12" data-animate>
+          <h3 class="text-xl font-semibold text-white">3. Initialize your project</h3>
+          <p class="text-slate-400 mt-3 leading-relaxed">
+            Navigate to your project directory and run the init command. Nova will detect your framework and generate a configuration file.
+          </p>
+          <div class="relative mt-4">
+            <div class="bg-slate-900 rounded-xl p-5 font-mono text-sm text-slate-200 overflow-x-auto">
+              <span class="text-slate-500 select-none">$ </span>cd my-project<br/>
+              <span class="text-slate-500 select-none">$ </span>nova init
+            </div>
+            <button class="absolute top-3 right-3 glass text-xs text-slate-400 px-2.5 py-1 rounded-lg hover:text-white transition-colors">Copy</button>
+          </div>
+
+          <!-- Generated config -->
+          <div class="relative mt-4">
+            <div class="bg-slate-900 rounded-xl p-5 font-mono text-sm overflow-x-auto leading-relaxed">
+              <div><span class="text-slate-500"># nova.config.yml</span></div>
+              <div><span class="text-cyan-400">name</span><span class="text-slate-300">: </span><span class="text-purple-400">my-project</span></div>
+              <div><span class="text-cyan-400">provider</span><span class="text-slate-300">: </span><span class="text-purple-400">aws</span></div>
+              <div><span class="text-cyan-400">region</span><span class="text-slate-300">: </span><span class="text-purple-400">us-east-1</span></div>
+              <div><span class="text-cyan-400">build</span><span class="text-slate-300">:</span></div>
+              <div><span class="text-slate-300">  </span><span class="text-cyan-400">command</span><span class="text-slate-300">: </span><span class="text-purple-400">npm run build</span></div>
+              <div><span class="text-slate-300">  </span><span class="text-cyan-400">output</span><span class="text-slate-300">: </span><span class="text-purple-400">dist</span></div>
+            </div>
+            <button class="absolute top-3 right-3 glass text-xs text-slate-400 px-2.5 py-1 rounded-lg hover:text-white transition-colors">Copy</button>
+          </div>
+        </section>
+
+        <!-- Step 4: Deploy -->
+        <section class="mt-12" data-animate>
+          <h3 class="text-xl font-semibold text-white">4. Deploy</h3>
+          <p class="text-slate-400 mt-3 leading-relaxed">
+            Deploy your project to production with a single command. Nova handles the build, distribution, and health checks automatically.
+          </p>
+          <div class="relative mt-4">
+            <div class="bg-slate-900 rounded-xl p-5 font-mono text-sm text-slate-200 overflow-x-auto">
+              <span class="text-slate-500 select-none">$ </span>nova deploy
+            </div>
+            <button class="absolute top-3 right-3 glass text-xs text-slate-400 px-2.5 py-1 rounded-lg hover:text-white transition-colors">Copy</button>
+          </div>
+
+          <!-- Terminal output mockup -->
+          <div class="mt-4">
+            <div class="bg-slate-900 rounded-xl p-5 font-mono text-sm overflow-x-auto leading-relaxed">
+              <div><span class="text-green-400">&#10003;</span><span class="text-slate-300"> Build completed </span><span class="text-slate-500">(1.2s)</span></div>
+              <div><span class="text-green-400">&#10003;</span><span class="text-slate-300"> Deployed to us-east-1 </span><span class="text-slate-500">(2.4s)</span></div>
+              <div><span class="text-green-400">&#10003;</span><span class="text-slate-300"> Health checks passing</span></div>
+              <div class="mt-2"><span class="text-slate-500">&rarr; </span><span class="text-cyan-400">https://my-project.nova.app</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Next Steps -->
+        <section class="mt-16" data-animate>
+          <h3 class="text-xl font-semibold text-white">Next steps</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
+            <a href="#" class="group glass-light rounded-xl p-4 glow-border block">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-white">Custom Domains</span>
+                <span class="text-slate-500 group-hover:text-white transition-colors">&rarr;</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-1">Learn how to connect your domain</p>
+            </a>
+            <a href="#" class="group glass-light rounded-xl p-4 glow-border block">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-white">CI/CD Integration</span>
+                <span class="text-slate-500 group-hover:text-white transition-colors">&rarr;</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-1">Automate your deployments</p>
+            </a>
+            <a href="#" class="group glass-light rounded-xl p-4 glow-border block">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-white">API Reference</span>
+                <span class="text-slate-500 group-hover:text-white transition-colors">&rarr;</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-1">Build with our REST API</p>
+            </a>
+          </div>
+        </section>
+
+        <!-- Bottom navigation -->
+        <div class="mt-16 pt-8 border-t border-slate-800/30 flex items-center justify-between">
+          <a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">&larr; Introduction</a>
+          <a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">Installation &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+  <Footer />
+</Layout>

@@ -1,0 +1,261 @@
+<section id="pricing" class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <!-- Header -->
+    <div class="text-left mb-12">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white leading-tight">
+        Simple, transparent<br />
+        <span class="gradient-text">pricing.</span>
+      </h2>
+      <p class="mt-4 text-lg text-slate-400">
+        Start free. Scale as you grow. No surprises.
+      </p>
+    </div>
+
+    <!-- Monthly/Yearly Toggle -->
+    <div class="flex items-center gap-3 mt-8">
+      <div class="glass rounded-full p-1 inline-flex items-center">
+        <button
+          id="toggle-monthly"
+          class="toggle-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-gradient-to-r from-indigo-600 to-purple-500 text-white"
+          data-period="monthly"
+        >
+          Monthly
+        </button>
+        <button
+          id="toggle-yearly"
+          class="toggle-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 text-slate-400"
+          data-period="yearly"
+        >
+          Yearly
+        </button>
+      </div>
+      <span class="bg-green-500/20 text-green-400 text-xs font-medium rounded-full px-2 py-0.5">
+        Save 20%
+      </span>
+    </div>
+
+    <!-- Pricing Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12 items-center">
+
+      <!-- TIER 1: Starter -->
+      <div class="glass-light rounded-2xl p-8 flex flex-col h-full">
+        <h3 class="text-lg font-semibold text-slate-300">Starter</h3>
+        <div class="mt-4 flex items-baseline gap-1">
+          <span class="text-5xl font-extrabold text-white">$0</span>
+          <span class="text-sm text-slate-500">/month</span>
+        </div>
+        <p class="mt-3 text-slate-400 text-sm">
+          Perfect for side projects and experiments.
+        </p>
+
+        <ul class="mt-8 space-y-3 flex-1">
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            1 project
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            100 deploys/month
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Community support
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Basic analytics
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            1 team member
+          </li>
+        </ul>
+
+        <button class="mt-8 w-full py-3 rounded-full text-sm font-medium text-slate-300 glass border border-white/10 hover:border-indigo-500/40 transition-all duration-300 cursor-pointer">
+          Get Started
+        </button>
+      </div>
+
+      <!-- TIER 2: Pro (Highlighted) -->
+      <div class="relative md:scale-105">
+        <!-- Most Popular Badge -->
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 z-10">
+          <span class="bg-gradient-to-r from-indigo-500 to-purple-500 text-white text-xs font-semibold px-4 py-1 rounded-full whitespace-nowrap">
+            Most Popular
+          </span>
+        </div>
+
+        <div class="gradient-border glass-light bg-indigo-500/5 rounded-2xl p-8 shadow-lg shadow-indigo-500/20 flex flex-col h-full">
+          <h3 class="text-lg font-semibold gradient-text">Pro</h3>
+          <div class="mt-4 flex items-baseline gap-1">
+            <span class="pricing-amount text-5xl font-extrabold text-white transition-opacity duration-300" data-monthly="$29" data-yearly="$23">$29</span>
+            <span class="text-sm text-slate-500">/month</span>
+          </div>
+          <p class="mt-3 text-slate-400 text-sm">
+            For growing teams shipping at scale.
+          </p>
+
+          <ul class="mt-8 space-y-3 flex-1">
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Unlimited projects
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Unlimited deploys
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Priority support
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Advanced analytics
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Up to 10 team members
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Custom domains
+            </li>
+            <li class="flex items-center gap-3 text-sm text-slate-300">
+              <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              API access
+            </li>
+          </ul>
+
+          <button class="mt-8 w-full py-3 rounded-full text-sm font-medium text-white bg-gradient-to-r from-indigo-600 to-purple-500 shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 transition-all duration-300 cursor-pointer">
+            Start Free Trial
+          </button>
+        </div>
+      </div>
+
+      <!-- TIER 3: Enterprise -->
+      <div class="glass-light rounded-2xl p-8 flex flex-col h-full">
+        <h3 class="text-lg font-semibold text-slate-300">Enterprise</h3>
+        <div class="mt-4 flex items-baseline gap-1">
+          <span class="pricing-amount text-5xl font-extrabold text-white transition-opacity duration-300" data-monthly="$99" data-yearly="$79">$99</span>
+          <span class="text-sm text-slate-500">/month</span>
+        </div>
+        <p class="mt-3 text-slate-400 text-sm">
+          For organizations that need everything.
+        </p>
+
+        <ul class="mt-8 space-y-3 flex-1">
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Unlimited team members
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            SSO &amp; SAML
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Dedicated support engineer
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            SLA guarantee
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Custom integrations
+          </li>
+          <li class="flex items-center gap-3 text-sm text-slate-300">
+            <svg class="w-5 h-5 shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Audit logs
+          </li>
+        </ul>
+
+        <button class="mt-8 w-full py-3 rounded-full text-sm font-medium text-slate-300 glass border border-white/10 hover:border-indigo-500/40 transition-all duration-300 cursor-pointer">
+          Contact Sales
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('astro:page-load', () => {
+    const monthlyBtn = document.getElementById('toggle-monthly');
+    const yearlyBtn = document.getElementById('toggle-yearly');
+    const pricingAmounts = document.querySelectorAll('.pricing-amount');
+
+    if (!monthlyBtn || !yearlyBtn) return;
+
+    function setActivePeriod(period: 'monthly' | 'yearly') {
+      const isYearly = period === 'yearly';
+
+      // Update toggle button styles
+      if (isYearly) {
+        yearlyBtn!.classList.add('bg-gradient-to-r', 'from-indigo-600', 'to-purple-500', 'text-white');
+        yearlyBtn!.classList.remove('text-slate-400');
+        monthlyBtn!.classList.remove('bg-gradient-to-r', 'from-indigo-600', 'to-purple-500', 'text-white');
+        monthlyBtn!.classList.add('text-slate-400');
+      } else {
+        monthlyBtn!.classList.add('bg-gradient-to-r', 'from-indigo-600', 'to-purple-500', 'text-white');
+        monthlyBtn!.classList.remove('text-slate-400');
+        yearlyBtn!.classList.remove('bg-gradient-to-r', 'from-indigo-600', 'to-purple-500', 'text-white');
+        yearlyBtn!.classList.add('text-slate-400');
+      }
+
+      // Animate price change
+      pricingAmounts.forEach((el) => {
+        const element = el as HTMLElement;
+        const price = isYearly ? element.dataset.yearly : element.dataset.monthly;
+
+        // Fade out
+        element.style.opacity = '0';
+
+        setTimeout(() => {
+          element.textContent = price || '';
+          // Fade in
+          element.style.opacity = '1';
+        }, 150);
+      });
+    }
+
+    monthlyBtn.addEventListener('click', () => setActivePeriod('monthly'));
+    yearlyBtn.addEventListener('click', () => setActivePeriod('yearly'));
+  });
+</script>

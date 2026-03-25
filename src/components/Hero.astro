@@ -1,0 +1,202 @@
+---
+// Hero section - full viewport landing with two-column layout
+---
+
+<section class="relative min-h-screen pt-32 pb-20 overflow-hidden">
+
+  <!-- ── Background Decorations ── -->
+  <div class="absolute top-40 right-20 w-72 h-72 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute -bottom-10 left-10 w-56 h-56 bg-purple-600/8 rounded-full blur-3xl pointer-events-none" aria-hidden="true"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-12">
+
+      <!-- ── LEFT COLUMN (Text) ── -->
+      <div class="w-full lg:w-[60%] flex flex-col items-start" data-animate>
+
+        <!-- Pill Badge -->
+        <span class="glass inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-mono text-indigo-300 mb-8">
+          <span class="relative flex h-2 w-2">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-indigo-400 opacity-75"></span>
+            <span class="relative inline-flex h-2 w-2 rounded-full bg-indigo-400"></span>
+          </span>
+          Now in Public Beta
+        </span>
+
+        <!-- Headline -->
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight tracking-tight text-white">
+          Ship products<br />
+          that <span class="gradient-text">users love.</span>
+        </h1>
+
+        <!-- Subtext -->
+        <p class="text-lg text-slate-400 max-w-lg mt-6 leading-relaxed">
+          Nova gives your team the deployment pipeline, analytics, and collaboration
+          tools to go from idea to production in minutes, not months.
+        </p>
+
+        <!-- Buttons -->
+        <div class="flex flex-wrap items-center gap-4 mt-10">
+          <a
+            href="#get-started"
+            class="group relative inline-flex items-center justify-center rounded-full bg-gradient-to-r from-indigo-600 to-purple-500 px-8 py-4 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-indigo-500/30 focus:outline-none focus:ring-2 focus:ring-indigo-400 focus:ring-offset-2 focus:ring-offset-slate-950"
+          >
+            Start Building Free
+            <svg class="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+          <a
+            href="#demo"
+            class="inline-flex items-center justify-center rounded-full glass px-8 py-4 text-sm font-semibold text-slate-300 transition-all duration-300 hover:text-white hover:scale-105 focus:outline-none focus:ring-2 focus:ring-indigo-400 focus:ring-offset-2 focus:ring-offset-slate-950"
+          >
+            <svg class="mr-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z" />
+            </svg>
+            See How It Works
+          </a>
+        </div>
+
+        <!-- Trust Bar -->
+        <div class="flex flex-wrap items-center gap-5 mt-12" data-animate>
+          <!-- Overlapping Avatars -->
+          <div class="flex -space-x-2.5">
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-indigo-600 text-xs font-bold text-white ring-2 ring-slate-950">AK</div>
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-cyan-500 text-xs font-bold text-slate-950 ring-2 ring-slate-950">ML</div>
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-purple-500 text-xs font-bold text-white ring-2 ring-slate-950">SR</div>
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-pink-500 text-xs font-bold text-white ring-2 ring-slate-950">JW</div>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-sm font-semibold text-slate-200">Trusted by 2,000+ teams</span>
+            <span class="text-xs text-amber-400 tracking-wide">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="text-slate-400">4.9/5</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── RIGHT COLUMN (Dashboard Mockup) ── -->
+      <div class="w-full lg:w-[40%] flex justify-center lg:justify-end" data-animate>
+        <div class="animate-float relative w-full max-w-md">
+
+          <!-- Glow under the mockup -->
+          <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 w-3/4 h-16 bg-indigo-500/20 blur-2xl rounded-full pointer-events-none" aria-hidden="true"></div>
+          <div class="absolute -bottom-10 left-1/2 -translate-x-1/2 w-1/2 h-12 bg-purple-500/15 blur-2xl rounded-full pointer-events-none" aria-hidden="true"></div>
+
+          <!-- macOS Window -->
+          <div class="glass rounded-xl overflow-hidden shadow-2xl shadow-indigo-500/10">
+
+            <!-- Title Bar -->
+            <div class="flex items-center gap-2 px-4 py-3 border-b border-white/5">
+              <div class="flex items-center gap-1.5">
+                <span class="block h-2.5 w-2.5 rounded-full bg-red-500"></span>
+                <span class="block h-2.5 w-2.5 rounded-full bg-yellow-500"></span>
+                <span class="block h-2.5 w-2.5 rounded-full bg-green-500"></span>
+              </div>
+              <span class="ml-2 text-xs font-mono text-slate-500">nova-dashboard</span>
+            </div>
+
+            <!-- Window Body -->
+            <div class="p-4 space-y-4">
+
+              <!-- Stat Cards Row -->
+              <div class="grid grid-cols-3 gap-3">
+                <!-- Deploys -->
+                <div class="glass-light rounded-lg p-3 text-center">
+                  <p class="text-[10px] uppercase tracking-wider text-slate-500 font-mono">Deploys</p>
+                  <p class="text-lg font-bold text-white mt-0.5">1,247</p>
+                  <div class="flex items-center justify-center gap-0.5 mt-1">
+                    <svg class="h-3 w-3 text-green-400" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l7.5-7.5 7.5 7.5" />
+                    </svg>
+                    <span class="text-[10px] font-mono text-green-400">+12%</span>
+                  </div>
+                </div>
+                <!-- Uptime -->
+                <div class="glass-light rounded-lg p-3 text-center">
+                  <p class="text-[10px] uppercase tracking-wider text-slate-500 font-mono">Uptime</p>
+                  <p class="text-lg font-bold text-white mt-0.5">99.97<span class="text-sm text-slate-400">%</span></p>
+                  <div class="flex items-center justify-center gap-0.5 mt-1">
+                    <span class="block h-1.5 w-1.5 rounded-full bg-green-400"></span>
+                    <span class="text-[10px] font-mono text-green-400">Healthy</span>
+                  </div>
+                </div>
+                <!-- Latency -->
+                <div class="glass-light rounded-lg p-3 text-center">
+                  <p class="text-[10px] uppercase tracking-wider text-slate-500 font-mono">Latency</p>
+                  <p class="text-lg font-bold text-white mt-0.5">24<span class="text-sm text-slate-400">ms</span></p>
+                  <div class="flex items-center justify-center gap-0.5 mt-1">
+                    <svg class="h-3 w-3 text-green-400" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l7.5-7.5 7.5 7.5" />
+                    </svg>
+                    <span class="text-[10px] font-mono text-green-400">-8ms</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mini Bar Chart -->
+              <div class="glass-light rounded-lg p-3">
+                <div class="flex items-center justify-between mb-2">
+                  <p class="text-[10px] uppercase tracking-wider text-slate-500 font-mono">Weekly Deploys</p>
+                  <p class="text-[10px] font-mono text-slate-500">Last 7 days</p>
+                </div>
+                <div class="flex items-end justify-between gap-1.5 h-16">
+                  <div class="flex-1 rounded-sm bg-indigo-500/60 transition-all duration-300" style="height: 45%"></div>
+                  <div class="flex-1 rounded-sm bg-indigo-500/70 transition-all duration-300" style="height: 65%"></div>
+                  <div class="flex-1 rounded-sm bg-indigo-500/60 transition-all duration-300" style="height: 40%"></div>
+                  <div class="flex-1 rounded-sm bg-indigo-500/80 transition-all duration-300" style="height: 85%"></div>
+                  <div class="flex-1 rounded-sm bg-purple-500/70 transition-all duration-300" style="height: 55%"></div>
+                  <div class="flex-1 rounded-sm bg-purple-500/80 transition-all duration-300" style="height: 75%"></div>
+                  <div class="flex-1 rounded-sm bg-gradient-to-t from-indigo-500 to-cyan-400 transition-all duration-300" style="height: 100%"></div>
+                </div>
+                <div class="flex justify-between mt-1.5">
+                  <span class="text-[9px] text-slate-600 font-mono">Mon</span>
+                  <span class="text-[9px] text-slate-600 font-mono">Tue</span>
+                  <span class="text-[9px] text-slate-600 font-mono">Wed</span>
+                  <span class="text-[9px] text-slate-600 font-mono">Thu</span>
+                  <span class="text-[9px] text-slate-600 font-mono">Fri</span>
+                  <span class="text-[9px] text-slate-600 font-mono">Sat</span>
+                  <span class="text-[9px] text-slate-600 font-mono">Sun</span>
+                </div>
+              </div>
+
+              <!-- Recent Deploys List -->
+              <div class="glass-light rounded-lg p-3">
+                <p class="text-[10px] uppercase tracking-wider text-slate-500 font-mono mb-2">Recent Deploys</p>
+                <ul class="space-y-2">
+                  <li class="flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                      <span class="block h-2 w-2 rounded-full bg-green-400"></span>
+                      <span class="text-xs font-mono text-slate-300">v2.4.1</span>
+                      <span class="text-[10px] text-slate-500">&middot;</span>
+                      <span class="text-[10px] text-slate-400">Production</span>
+                    </div>
+                    <span class="text-[10px] font-mono text-slate-600">2m ago</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                      <span class="block h-2 w-2 rounded-full bg-green-400"></span>
+                      <span class="text-xs font-mono text-slate-300">v2.4.0</span>
+                      <span class="text-[10px] text-slate-500">&middot;</span>
+                      <span class="text-[10px] text-slate-400">Staging</span>
+                    </div>
+                    <span class="text-[10px] font-mono text-slate-600">14m ago</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                      <span class="block h-2 w-2 rounded-full bg-green-400"></span>
+                      <span class="text-xs font-mono text-slate-300">v2.3.9</span>
+                      <span class="text-[10px] text-slate-500">&middot;</span>
+                      <span class="text-[10px] text-slate-400">Production</span>
+                    </div>
+                    <span class="text-[10px] font-mono text-slate-600">1h ago</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

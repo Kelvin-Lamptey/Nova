@@ -1,0 +1,154 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Blog | Nova">
+  <Nav />
+
+  <main>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-12 max-w-5xl mx-auto px-6">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white text-left">Blog</h1>
+      <p class="text-lg text-slate-400 mt-4">Engineering updates, product news, and the occasional deep dive.</p>
+    </section>
+
+    <!-- Category Filter -->
+    <div class="max-w-5xl mx-auto px-6 mt-8">
+      <div class="flex flex-wrap gap-2">
+        <button class="bg-gradient-to-r from-indigo-600 to-purple-500 text-white rounded-full px-4 py-1.5 text-sm font-medium">All</button>
+        <button class="text-slate-400 hover:text-white rounded-full px-4 py-1.5 text-sm font-medium glass hover:glass transition">Engineering</button>
+        <button class="text-slate-400 hover:text-white rounded-full px-4 py-1.5 text-sm font-medium glass hover:glass transition">Product</button>
+        <button class="text-slate-400 hover:text-white rounded-full px-4 py-1.5 text-sm font-medium glass hover:glass transition">Company</button>
+        <button class="text-slate-400 hover:text-white rounded-full px-4 py-1.5 text-sm font-medium glass hover:glass transition">Changelog</button>
+      </div>
+    </div>
+
+    <!-- Featured Post -->
+    <div class="max-w-5xl mx-auto px-6 mt-12" data-animate>
+      <a href="#" class="block glass-light rounded-2xl overflow-hidden glow-border">
+        <div class="flex flex-col md:flex-row">
+          <!-- Image Placeholder -->
+          <div class="md:w-1/2 h-64 md:h-auto bg-gradient-to-br from-indigo-600/20 via-purple-600/10 to-cyan-600/10 relative flex items-center justify-center">
+            <!-- Subtle dot pattern overlay -->
+            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle, rgba(255,255,255,0.15) 1px, transparent 1px); background-size: 24px 24px;"></div>
+            <span class="text-xs font-mono tracking-wider text-indigo-300 glass rounded-full px-3 py-1 relative z-10">FEATURED</span>
+          </div>
+          <!-- Content -->
+          <div class="md:w-1/2 p-8">
+            <span class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Engineering</span>
+            <h2 class="text-2xl font-bold text-white mt-3">How We Reduced Deploy Times by 94%</h2>
+            <p class="text-slate-400 text-sm mt-3 leading-relaxed">A deep dive into the architecture changes that took our deployment pipeline from 45 seconds to under 3. Covering incremental builds, edge caching, and our custom orchestration layer.</p>
+            <div class="mt-6 flex items-center gap-4">
+              <div class="flex items-center gap-2">
+                <div class="w-7 h-7 rounded-full bg-indigo-500 flex items-center justify-center text-xs text-white font-semibold">AK</div>
+                <span class="text-sm text-slate-400">Alex Kim</span>
+              </div>
+              <span class="text-sm text-slate-500">Mar 12, 2026</span>
+              <span class="text-sm text-slate-500">8 min read</span>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Blog Post Grid -->
+    <div class="max-w-5xl mx-auto px-6 mt-12 pb-24">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-animate-stagger>
+
+        <!-- Post 1 -->
+        <a href="#" class="block glass-light rounded-xl overflow-hidden glow-border" data-animate>
+          <div class="h-40 bg-gradient-to-br from-purple-600/15 to-pink-600/10"></div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-purple-400 uppercase tracking-wider">Product</span>
+            <h3 class="text-lg font-semibold text-white mt-2">Introducing Team Spaces</h3>
+            <p class="text-sm text-slate-400 mt-2 line-clamp-3">Organize your projects and deployments with dedicated team workspaces. Includes role-based access, shared environments, and team analytics.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Mar 8, 2026</span>
+              <span class="text-xs text-slate-500">5 min read</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post 2 -->
+        <a href="#" class="block glass-light rounded-xl overflow-hidden glow-border" data-animate>
+          <div class="h-40 bg-gradient-to-br from-cyan-600/15 to-indigo-600/10"></div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Engineering</span>
+            <h3 class="text-lg font-semibold text-white mt-2">Building Our Real-Time Analytics Pipeline</h3>
+            <p class="text-sm text-slate-400 mt-2 line-clamp-3">How we process 2M events per second using ClickHouse, Kafka, and a custom aggregation layer to deliver sub-second dashboard updates.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Mar 3, 2026</span>
+              <span class="text-xs text-slate-500">12 min read</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post 3 -->
+        <a href="#" class="block glass-light rounded-xl overflow-hidden glow-border" data-animate>
+          <div class="h-40 bg-gradient-to-br from-green-600/10 to-cyan-600/10"></div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Changelog</span>
+            <h3 class="text-lg font-semibold text-white mt-2">March 2026: What's New</h3>
+            <p class="text-sm text-slate-400 mt-2 line-clamp-3">Auto-scaling improvements, new EU regions, GitHub Actions integration overhaul, and 14 other updates from the past month.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Mar 1, 2026</span>
+              <span class="text-xs text-slate-500">3 min read</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post 4 -->
+        <a href="#" class="block glass-light rounded-xl overflow-hidden glow-border" data-animate>
+          <div class="h-40 bg-gradient-to-br from-indigo-600/15 to-purple-600/10"></div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">Company</span>
+            <h3 class="text-lg font-semibold text-white mt-2">Nova Raises $18M Series A</h3>
+            <p class="text-sm text-slate-400 mt-2 line-clamp-3">We're excited to announce our Series A led by Sequoia. Here's what this means for our product roadmap and the team.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Feb 22, 2026</span>
+              <span class="text-xs text-slate-500">4 min read</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post 5 -->
+        <a href="#" class="block glass-light rounded-xl overflow-hidden glow-border" data-animate>
+          <div class="h-40 bg-gradient-to-br from-pink-600/10 to-purple-600/10"></div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Engineering</span>
+            <h3 class="text-lg font-semibold text-white mt-2">Zero-Downtime Deployments at Scale</h3>
+            <p class="text-sm text-slate-400 mt-2 line-clamp-3">The technical story behind our blue-green deployment system that handles thousands of concurrent deploys without dropping a single request.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Feb 15, 2026</span>
+              <span class="text-xs text-slate-500">10 min read</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post 6 -->
+        <a href="#" class="block glass-light rounded-xl overflow-hidden glow-border" data-animate>
+          <div class="h-40 bg-gradient-to-br from-indigo-600/10 to-cyan-600/15"></div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-purple-400 uppercase tracking-wider">Product</span>
+            <h3 class="text-lg font-semibold text-white mt-2">Custom Domains: The Complete Guide</h3>
+            <p class="text-sm text-slate-400 mt-2 line-clamp-3">Everything you need to know about connecting your domain to Nova, including SSL, CNAME setup, and wildcard subdomains.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Feb 8, 2026</span>
+              <span class="text-xs text-slate-500">6 min read</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Load More -->
+      <div class="text-center mt-12">
+        <button class="glass rounded-full px-8 py-3 text-sm font-medium text-slate-300 hover:text-white transition">Load more posts</button>
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>
